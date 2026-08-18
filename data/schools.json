@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-05-30",
+  "source": {
+    "type": "sanitized_example",
+    "note": "Fake sample data for public repository use."
+  },
+  "programs": [
+    {
+      "id": "example-mscs",
+      "school": "Example University",
+      "program": "MS Computer Science",
+      "country": "US",
+      "region": "United States",
+      "tier": "A",
+      "ladder": "main",
+      "status": "planning",
+      "estimatedBudgetUsdTenThousands": 10,
+      "primaryArea": "CS",
+      "keepInMainPool": true,
+      "claudeV7Note": "Example record only."
+    },
+    {
+      "id": "sample-ai-msc",
+      "school": "Sample Institute of Technology",
+      "program": "MSc Artificial Intelligence",
+      "country": "UK",
+      "region": "United Kingdom",
+      "tier": "A+",
+      "ladder": "rush",
+      "status": "planning",
+      "estimatedBudgetUsdTenThousands": 8,
+      "primaryArea": "AI",
+      "keepInMainPool": true,
+      "claudeV7Note": "Example record only."
+    },
+    {
+      "id": "demo-data-msc",
+      "school": "Demo National University",
+      "program": "MSc Data Science",
+      "country": "SG",
+      "region": "Singapore",
+      "tier": "A",
+      "ladder": "safe",
+      "status": "planning",
+      "estimatedBudgetUsdTenThousands": 5,
+      "primaryArea": "Data Science",
+      "keepInMainPool": true,
+      "claudeV7Note": "Example record only."
+    }
+  ]
+}
