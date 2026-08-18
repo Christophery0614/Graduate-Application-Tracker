@@ -193,4 +193,3 @@ This project is for educational and personal use. When using real application da
 
 ---
 
-**Questions or feedback?** Open an issue or reach out to the project maintainer.
