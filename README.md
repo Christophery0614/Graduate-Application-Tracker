@@ -1,6 +1,8 @@
-# 🎓 Graduate Application Tracker
+# Graduate Application Tracker 研究生申请追踪器
 
 A local-first graduate application tracker built with React, Vite, Node.js, and SQLite. Keep your grad school applications organized — all in one place.
+
+本项目是一个采用 React、Vite、Node.js 及 SQLite 打造的本地化研究生申请追踪系统。它将所有院校的申请信息集中存储于本地，帮助你高效管理申请进度、材料与截止日期，实现一站式、全流程的统筹规划。
 
 ---
 
